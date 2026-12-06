@@ -1,8 +1,8 @@
 # ChipDocs Autodesk Fusion 360 Electronics & EAGLE (`.lbr`) Library
 
-![Verified Parts](https://img.shields.io/badge/Verified_.LBR_Libraries-11,178-ea580c?style=flat-square) ![Format](https://img.shields.io/badge/Eagle_XML-DTD_9.6.2-0f172a?style=flat-square) ![Standard](https://img.shields.io/badge/IPC--7351B_%2B_60%25_Paste-10b981?style=flat-square)
+![Verified Parts](https://img.shields.io/badge/Verified_.LBR_Libraries-11,478-ea580c?style=flat-square) ![Format](https://img.shields.io/badge/Eagle_XML-DTD_9.6.2-0f172a?style=flat-square) ![Standard](https://img.shields.io/badge/IPC--7351B_%2B_60%25_Paste-10b981?style=flat-square)
 
-> Clean-room **Autodesk Fusion 360 Electronics** & **CadSoft EAGLE 9.6.2** `.lbr` libraries (complete `<packages>` + `<symbols>` + `<devicesets>` + 60% windowed QFN thermal paste stencils) for **11,178+ components** from **[chipdocs.org](https://chipdocs.org)**.
+> Clean-room **Autodesk Fusion 360 Electronics** & **CadSoft EAGLE 9.6.2** `.lbr` libraries (complete `<packages>` + `<symbols>` + `<devicesets>` + 60% windowed QFN thermal paste stencils) for **11,478+ components** from **[chipdocs.org](https://chipdocs.org)**.
 
 ## How to Import into Fusion 360 Electronics / EAGLE
 1. Download any `.lbr` file from `libraries/` below or directly from [chipdocs.org](https://chipdocs.org/parts).
@@ -19,7 +19,7 @@
 - **[IC Equivalents & Drop-In Replacement Finder](https://chipdocs.org/equivalents)** & **[Side-by-Side Pinout Comparator](https://chipdocs.org/compare)**
 - **[PDF Datasheet → Multi-EDA CAD Compiler](https://chipdocs.org/instancad)**
 
-## Featured Verified Fusion 360 / EAGLE `.LBR` Libraries (46 Parts)
+## Featured Verified Fusion 360 / EAGLE `.LBR` Libraries (48 Parts)
 | Part Number (MPN) | Manufacturer | Package | Pins | Interactive 2D/3D | Direct CAD | Equivalents |
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- |
 | **STM32F103VGT6** | STMicroelectronics | `LQFP-100(14x14)` | 100 | [![STM32F103VGT6](https://chipdocs.org/badge/STM32F103VGT6.svg)](https://chipdocs.org/parts/STM32F103VGT6/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C8305/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103VGT6) |
@@ -53,8 +53,10 @@
 | **LM2596S-5.0/NOPB** | Texas Instruments | `TO-263-5` | 6 | [![LM2596S-5.0/NOPB](https://chipdocs.org/badge/LM2596S-5.0-NOPB.svg)](https://chipdocs.org/parts/LM2596S-5.0-NOPB/TI/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C116713/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/LM2596S-5.0-NOPB) |
 | **TPS5430DDAR** | Texas Instruments | `SOIC-8-EP` | 9 | [![TPS5430DDAR](https://chipdocs.org/badge/TPS5430DDAR.svg)](https://chipdocs.org/parts/TPS5430DDAR/TI/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C9864/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/TPS5430DDAR) |
 | **XL4015E1** | XLSEMI | `TO-263-5` | 6 | [![XL4015E1](https://chipdocs.org/badge/XL4015E1.svg)](https://chipdocs.org/parts/XL4015E1/XLSEMI/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C51661/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/XL4015E1) |
+| **ATMEGA328P-MMH** | Microchip Technology | `VQFN-28-EP(5x5)` | 29 | [![ATMEGA328P-MMH](https://chipdocs.org/badge/ATMEGA328P-MMH.svg)](https://chipdocs.org/parts/ATMEGA328P-MMH/MICROCHIP/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C783592/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/ATMEGA328P-MMH) |
 | **ATMEGA328PB-AUR** | Microchip Technology | `TQFP-32(7x7)` | 32 | [![ATMEGA328PB-AUR](https://chipdocs.org/badge/ATMEGA328PB-AUR.svg)](https://chipdocs.org/parts/ATMEGA328PB-AUR/MICROCHIP/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C461612/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/ATMEGA328PB-AUR) |
 | **ATMEGA328P-AU** | Microchip Technology | `TQFP-32(7x7)` | 32 | [![ATMEGA328P-AU](https://chipdocs.org/badge/ATMEGA328P-AU.svg)](https://chipdocs.org/parts/ATMEGA328P-AU/MICROCHIP/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C14877/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/ATMEGA328P-AU) |
+| **ATMEGA48PA-AN** | Microchip Technology | `TQFP-32(7x7)` | 32 | [![ATMEGA48PA-AN](https://chipdocs.org/badge/ATMEGA48PA-AN.svg)](https://chipdocs.org/parts/ATMEGA48PA-AN/MICROCHIP/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C1341143/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/ATMEGA48PA-AN) |
 | **NE555P** | Texas Instruments | `DIP-8` | 8 | [![NE555P](https://chipdocs.org/badge/NE555P.svg)](https://chipdocs.org/parts/NE555P/TI/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C46749/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/NE555P) |
 | **LM358DR** | Texas Instruments | `SOIC-8` | 8 | [![LM358DR](https://chipdocs.org/badge/LM358DR.svg)](https://chipdocs.org/parts/LM358DR/TI/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C5423/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/LM358DR) |
 | **SN74HC595DR** | Texas Instruments | `SOIC-16` | 16 | [![SN74HC595DR](https://chipdocs.org/badge/SN74HC595DR.svg)](https://chipdocs.org/parts/SN74HC595DR/TI/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C10092/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/SN74HC595DR) |
