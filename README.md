@@ -1,8 +1,8 @@
 # ChipDocs Autodesk Fusion 360 Electronics & EAGLE (`.lbr`) Library
 
-![Verified Parts](https://img.shields.io/badge/Verified_.LBR_Libraries-17,260-ea580c?style=flat-square) ![Format](https://img.shields.io/badge/Eagle_XML-DTD_9.6.2-0f172a?style=flat-square) ![Standard](https://img.shields.io/badge/IPC--7351B_%2B_60%25_Paste-10b981?style=flat-square)
+![Verified Parts](https://img.shields.io/badge/Verified_.LBR_Libraries-17,529-ea580c?style=flat-square) ![Format](https://img.shields.io/badge/Eagle_XML-DTD_9.6.2-0f172a?style=flat-square) ![Standard](https://img.shields.io/badge/IPC--7351B_%2B_60%25_Paste-10b981?style=flat-square)
 
-> Clean-room **Autodesk Fusion 360 Electronics** & **CadSoft EAGLE 9.6.2** `.lbr` libraries (complete `<packages>` + `<symbols>` + `<devicesets>` + 60% windowed QFN thermal paste stencils) for **17,260+ components** from **[chipdocs.org](https://chipdocs.org)**.
+> Clean-room **Autodesk Fusion 360 Electronics** & **CadSoft EAGLE 9.6.2** `.lbr` libraries (complete `<packages>` + `<symbols>` + `<devicesets>` + 60% windowed QFN thermal paste stencils) for **17,529+ components** from **[chipdocs.org](https://chipdocs.org)**.
 
 ## How to Import into Fusion 360 Electronics / EAGLE
 1. Download any `.lbr` file from `libraries/` below or directly from [chipdocs.org](https://chipdocs.org/parts).
@@ -23,9 +23,9 @@
 | Part Number (MPN) | Manufacturer | Package | Pins | Interactive 2D/3D | Direct CAD | Equivalents |
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- |
 | **STM32F103VGT6** | STMicroelectronics | `LQFP-100(14x14)` | 100 | [![STM32F103VGT6](https://chipdocs.org/badge/STM32F103VGT6.svg)](https://chipdocs.org/parts/STM32F103VGT6/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C8305/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103VGT6) |
+| **STM32F103VBT6+TD** | Generic | `LQFP-100_L14.0-W14.0-P0.50-LS16.0-TL_1` | 100 | [![STM32F103VBT6+TD](https://chipdocs.org/badge/STM32F103VBT6-TD.svg)](https://chipdocs.org/parts/STM32F103VBT6-TD/Generic/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C53327628/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103VBT6-TD) |
 | **STM32F103C4T6A** | STMicroelectronics | `LQFP-48(7x7)` | 48 | [![STM32F103C4T6A](https://chipdocs.org/badge/STM32F103C4T6A.svg)](https://chipdocs.org/parts/STM32F103C4T6A/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C1337116/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103C4T6A) |
 | **STM32F103ZDH6** | STMicroelectronics | `LFBGA-144` | 144 | [![STM32F103ZDH6](https://chipdocs.org/badge/STM32F103ZDH6.svg)](https://chipdocs.org/parts/STM32F103ZDH6/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C2965450/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103ZDH6) |
-| **STM32F103ZGH6** | STMicroelectronics | `LFBGA-144` | 144 | [![STM32F103ZGH6](https://chipdocs.org/badge/STM32F103ZGH6.svg)](https://chipdocs.org/parts/STM32F103ZGH6/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C1337154/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103ZGH6) |
 | **STM32F407ZGT6TR** | STMicroelectronics | `LQFP-144(20x20)` | 144 | [![STM32F407ZGT6TR](https://chipdocs.org/badge/STM32F407ZGT6TR.svg)](https://chipdocs.org/parts/STM32F407ZGT6TR/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C1340481/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F407ZGT6TR) |
 | **STM32F400CBT6** | STMicroelectronics | `LQFP-48(7x7)` | 48 | [![STM32F400CBT6](https://chipdocs.org/badge/STM32F400CBT6.svg)](https://chipdocs.org/parts/STM32F400CBT6/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C2874817/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F400CBT6) |
 | **STM32F427IIT6** | STMicroelectronics | `LQFP-176(24x24)` | 176 | [![STM32F427IIT6](https://chipdocs.org/badge/STM32F427IIT6.svg)](https://chipdocs.org/parts/STM32F427IIT6/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C2969761/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F427IIT6) |
