@@ -1,8 +1,8 @@
 # ChipDocs Autodesk Fusion 360 Electronics & EAGLE (`.lbr`) Library
 
-![Verified Parts](https://img.shields.io/badge/Verified_.LBR_Libraries-18,440-ea580c?style=flat-square) ![Format](https://img.shields.io/badge/Eagle_XML-DTD_9.6.2-0f172a?style=flat-square) ![Standard](https://img.shields.io/badge/IPC--7351B_%2B_60%25_Paste-10b981?style=flat-square)
+![Verified Parts](https://img.shields.io/badge/Verified_.LBR_Libraries-18,716-ea580c?style=flat-square) ![Format](https://img.shields.io/badge/Eagle_XML-DTD_9.6.2-0f172a?style=flat-square) ![Standard](https://img.shields.io/badge/IPC--7351B_%2B_60%25_Paste-10b981?style=flat-square)
 
-> Clean-room **Autodesk Fusion 360 Electronics** & **CadSoft EAGLE 9.6.2** `.lbr` libraries (complete `<packages>` + `<symbols>` + `<devicesets>` + 60% windowed QFN thermal paste stencils) for **18,440+ components** from **[chipdocs.org](https://chipdocs.org)**.
+> Clean-room **Autodesk Fusion 360 Electronics** & **CadSoft EAGLE 9.6.2** `.lbr` libraries (complete `<packages>` + `<symbols>` + `<devicesets>` + 60% windowed QFN thermal paste stencils) for **18,716+ components** from **[chipdocs.org](https://chipdocs.org)**.
 
 ## How to Import into Fusion 360 Electronics / EAGLE
 1. Download any `.lbr` file from `libraries/` below or directly from [chipdocs.org](https://chipdocs.org/parts).
@@ -19,7 +19,7 @@
 - **[IC Equivalents & Drop-In Replacement Finder](https://chipdocs.org/equivalents)** & **[Side-by-Side Pinout Comparator](https://chipdocs.org/compare)**
 - **[PDF Datasheet → Multi-EDA CAD Compiler](https://chipdocs.org/instancad)**
 
-## Featured Verified Fusion 360 / EAGLE `.LBR` Libraries (51 Parts)
+## Featured Verified Fusion 360 / EAGLE `.LBR` Libraries (54 Parts)
 | Part Number (MPN) | Manufacturer | Package | Pins | Interactive 2D/3D | Direct CAD | Equivalents |
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- |
 | **STM32F103VGT6** | STMicroelectronics | `LQFP-100(14x14)` | 100 | [![STM32F103VGT6](https://chipdocs.org/badge/STM32F103VGT6.svg)](https://chipdocs.org/parts/STM32F103VGT6/ST/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C8305/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103VGT6) |
@@ -38,7 +38,10 @@
 | **ESP32-C3-MINI-1-H4** | Espressif Systems | `SMD,16.6x13.2mm` | 53 | [![ESP32-C3-MINI-1-H4](https://chipdocs.org/badge/ESP32-C3-MINI-1-H4.svg)](https://chipdocs.org/parts/ESP32-C3-MINI-1-H4/ESPRESSIF/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C2934569/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/ESP32-C3-MINI-1-H4) |
 | **ESP32-C3-MINI-1U-N4** | Espressif Systems | `SMD,13.2x12.5mm` | 61 | [![ESP32-C3-MINI-1U-N4](https://chipdocs.org/badge/ESP32-C3-MINI-1U-N4.svg)](https://chipdocs.org/parts/ESP32-C3-MINI-1U-N4/ESPRESSIF/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C2911374/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/ESP32-C3-MINI-1U-N4) |
 | **ESP32-C3-MINI-1-H4X** | Espressif Systems | `SMD,16.6x13.2mm` | 53 | [![ESP32-C3-MINI-1-H4X](https://chipdocs.org/badge/ESP32-C3-MINI-1-H4X.svg)](https://chipdocs.org/parts/ESP32-C3-MINI-1-H4X/ESPRESSIF/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C41349510/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/ESP32-C3-MINI-1-H4X) |
-| **NRF52840-QIAA-R** | Nordic Semiconductor | `AQFN-73-EP(7x7)` | 73 | [![NRF52840-QIAA-R](https://chipdocs.org/badge/NRF52840-QIAA-R.svg)](https://chipdocs.org/parts/NRF52840-QIAA-R/NORDIC/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C190794/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/NRF52840-QIAA-R) |
+| **NRF52840-QFAA-R** | Nordic Semiconductor | `QFN-48(6x6)` | 49 | [![NRF52840-QFAA-R](https://chipdocs.org/badge/NRF52840-QFAA-R.svg)](https://chipdocs.org/parts/NRF52840-QFAA-R/NORDIC/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C3606885/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/NRF52840-QFAA-R) |
+| **NRF52840-CKAA-F-R7** | Nordic Semiconductor | `WLCSP-93(3.5x3.6)` | 94 | [![NRF52840-CKAA-F-R7](https://chipdocs.org/badge/NRF52840-CKAA-F-R7.svg)](https://chipdocs.org/parts/NRF52840-CKAA-F-R7/NORDIC/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C3606764/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/NRF52840-CKAA-F-R7) |
+| **NRF52840-QIAA-T** | Nordic Semiconductor | `AQFN-73-EP(7x7)` | 73 | [![NRF52840-QIAA-T](https://chipdocs.org/badge/NRF52840-QIAA-T.svg)](https://chipdocs.org/parts/NRF52840-QIAA-T/NORDIC/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C3007766/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/NRF52840-QIAA-T) |
+| **NRF52840-QIAA-R7** | Nordic Semiconductor | `AQFN-73-EP(7x7)` | 73 | [![NRF52840-QIAA-R7](https://chipdocs.org/badge/NRF52840-QIAA-R7.svg)](https://chipdocs.org/parts/NRF52840-QIAA-R7/NORDIC/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C1851953/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/NRF52840-QIAA-R7) |
 | **RP2040** | Raspberry Pi | `LQFN-56(7x7)` | 57 | [![RP2040](https://chipdocs.org/badge/RP2040.svg)](https://chipdocs.org/parts/RP2040/Raspberry-Pi/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C2040/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/RP2040) |
 | **RP2040-Zero** | Waveshare | `-` | 33 | [![RP2040-Zero](https://chipdocs.org/badge/RP2040-Zero.svg)](https://chipdocs.org/parts/RP2040-Zero/Waveshare/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C5350143/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/RP2040-Zero) |
 | **RP2040-Tiny** | Waveshare | `-` | 23 | [![RP2040-Tiny](https://chipdocs.org/badge/RP2040-Tiny.svg)](https://chipdocs.org/parts/RP2040-Tiny/Waveshare/view-part) | [Download .LBR](https://chipdocs.org/api/v1/assets/C7437606/cleanroom/library.lbr) | [Drop-In Alts](https://chipdocs.org/equivalents/RP2040-Tiny) |
